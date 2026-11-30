@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ternary AI Logic Ltd — the AI chip that knows when it isn't sure</title>
+<meta name="description" content="Ternary AI Logic Ltd designs ternary AI chips: two ordinary wires per weight, no multipliers, and a hardware 'maybe'. Licensing only. Bournemouth, UK.">
+<style>
+  :root { --bg:#0b0b0b; --panel:#151515; --line:#262626; --text:#e8e8e8; --dim:#9a9a9a; --green:#39FF14; --pink:#FF2E9A; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font:17px/1.6 -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; }
+  .wrap { max-width:920px; margin:0 auto; padding:0 24px; }
+  header { padding:48px 0 20px; text-align:center; }
+  header img { width:100%; max-width:560px; height:auto; }
+  .tag { color:var(--dim); letter-spacing:.08em; font-size:14px; margin-top:8px; }
+  .rule { height:2px; background:var(--green); margin:20px auto 0; max-width:560px; box-shadow:0 0 12px rgba(57,255,20,.5); }
+  h1 { font-size:clamp(30px,5vw,46px); line-height:1.15; margin:48px 0 16px; text-align:center; }
+  h1 em { font-style:normal; color:var(--pink); }
+  h2 { font-size:22px; margin:56px 0 16px; color:var(--green); letter-spacing:.02em; }
+  p { margin:0 0 16px; }
+  .lead { font-size:19px; color:#d6d6d6; text-align:center; max-width:760px; margin:0 auto 16px; }
+  .cards { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:14px; }
+  .card { background:var(--panel); border:1px solid var(--line); border-radius:10px; padding:18px 18px 14px; }
+  .card b { display:block; font-size:20px; color:#fff; margin-bottom:4px; }
+  .card span { color:var(--dim); font-size:15px; }
+  .label { display:inline-block; font-size:11px; letter-spacing:.08em; text-transform:uppercase; padding:2px 7px; border-radius:4px; margin-top:8px; }
+  .m { background:rgba(57,255,20,.12); color:var(--green); }
+  .d { background:rgba(255,46,154,.12); color:var(--pink); }
+  ul { padding-left:20px; margin:0 0 16px; }
+  li { margin-bottom:8px; }
+  .note { color:var(--dim); font-size:14px; }
+  .contact { background:var(--panel); border:1px solid var(--line); border-left:3px solid var(--green); border-radius:10px; padding:20px 22px; }
+  a { color:var(--green); }
+  footer { margin:64px 0 0; padding:24px 0 40px; border-top:1px solid var(--line); color:var(--dim); font-size:13px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <img src="logo.png" alt="Ternary AI Logic Ltd">
+    <div class="tag">Ternary AI semiconductors · silicon to light</div>
+    <div class="rule"></div>
+  </header>
+
+  <h1>The AI chip that knows<br>when it <em>isn't sure</em></h1>
+  <p class="lead">AI models are moving to three-value weights (−1, 0, +1). We design the hardware for them: each weight runs on two ordinary binary wires, so it works on any standard chip process. No multipliers — each weight simply adds, subtracts or skips. And when an answer is too close to call, the chip says <b>"maybe"</b> in hardware instead of guessing.</p>
+
+  <h2>Why now</h2>
+  <p>Binary and silicon are hitting a wall: power, not speed, is now the limit. Big tech is even planning AI data centres in orbit just to find enough of it. We want to fix it on Earth — the same AI work on far less electricity, from a chip that flags uncertainty instead of hiding it.</p>
+
+  <h2>Results so far</h2>
+  <div class="cards">
+    <div class="card"><b>About 84% less working power</b><span>per compute unit than binary on dedicated multiplier blocks — FPGA board, measured at the socket</span><br><span class="label m">Measured</span></div>
+    <div class="card"><b>80% fewer logic cells</b><span>ternary multiply–accumulate vs binary 8-bit, same FPGA, same tools</span><br><span class="label m">Measured</span></div>
+    <div class="card"><b>40% faster clock</b><span>175 vs 125 MHz on a Lattice ECP5 board</span><br><span class="label m">Measured</span></div>
+    <div class="card"><b>1,483 of 1,483 bit-exact</b><span>the whole chip on a board, with a 10-hour soak and zero errors</span><br><span class="label m">Measured</span></div>
+    <div class="card"><b>82% → 92% right</b><span>on 200 new questions, by saying "maybe" on the closest calls</span><br><span class="label m">Measured</span></div>
+    <div class="card"><b>About 60% smaller, 47% less power</b><span>layout study on a 130 nm process vs a binary 8-bit design</span><br><span class="label d">Design-tool estimate</span></div>
+  </div>
+  <p class="note" style="margin-top:12px">Figures are measured on FPGA boards or produced by the named design tools — not yet foundry silicon.</p>
+
+  <h2>Where it matters</h2>
+  <ul>
+    <li><b>On-device AI</b> — phones, cars, drones: bigger models in the same memory and power budget.</li>
+    <li><b>Safety-critical systems</b> — medical, vehicles, aircraft: a chip that flags uncertainty instead of guessing.</li>
+    <li><b>Data centres</b> — more inference per square millimetre, with no multipliers and far less power.</li>
+  </ul>
+
+  <h2>Business and IP</h2>
+  <ul>
+    <li>Licensing only: an up-front fee plus a royalty per chip. No factories, no retail product.</li>
+    <li>UK patent applications filed 6 November 2026, including GB2626421.8 and GB2626436.6.</li>
+    <li>Raising a £1.5m seed round (SEIS/EIS) to take the design to its first own silicon.</li>
+  </ul>
+
+  <h2>Contact</h2>
+  <div class="contact">
+    <p style="margin:0 0 6px"><b>Lucas (Luke) Rickard</b> — Founder and Managing Director</p>
+    <p style="margin:0"><a href="mailto:ternaryailogic@gmail.com">ternaryailogic@gmail.com</a></p>
+    <p class="note" style="margin:10px 0 0">Investors and partners: our pitch deck, business plan and detailed results are available under a mutual NDA.</p>
+  </div>
+
+  <footer>
+    Ternary AI Logic Ltd · Registered in England and Wales, company no. 17603036<br>
+    Registered office: 10 Blue Cedars, 2 Portchester Place, Bournemouth BH8 8JS<br>
+    © 2026 Ternary AI Logic Ltd
+  </footer>
+</div>
+</body>
+</html>
